@@ -1,0 +1,1999 @@
+INFO:__main__:✅ Modelo SINTÉTICO cargado exitosamente desde /home/saywite/Documents/sifrah/ml-prediction/scripts/deployment/../../models/mlm_leadership_model.pkl
+INFO:__main__:📊 Features esperadas: 23 columnas
+INFO:__main__:🔧 Tipo de modelo: GradientBoostingClassifier
+🚀 Iniciando MLM API Server - Modelo SINTÉTICO
+📍 Puerto: 5001
+🔗 Endpoints disponibles:
+   - GET  /health
+   - POST /predict
+   - POST /predict/batch
+   - POST /compare
+==================================================
+ * Serving Flask app 'mlm_api_server_synthetic'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.2.95:5001
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:05] "GET /health HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:06] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:07] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Alto (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:08] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Bajo (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -
+INFO:__main__:✅ Features preparadas: (1, 23)
+/home/saywite/.local/lib/python3.13/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but StandardScaler was fitted with feature names
+  warnings.warn(
+INFO:__main__:✅ Predicción SINTÉTICA realizada: Medio (prob: 1.000)
+INFO:werkzeug:127.0.0.1 - - [31/Aug/2025 18:20:09] "POST /predict HTTP/1.1" 200 -

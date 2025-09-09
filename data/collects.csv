@@ -1,0 +1,309 @@
+date,id,userId,cash,bank,account,account_type,amount,office,status,desc,collect_id
+2024-04-09 16:16:37.742,8apuihxz23t,ntejigi3xq,False,,,,270.0,central,approved,,661569e5338c38001564830c
+2024-04-15 16:52:25.409,b4ohwldrg6j,kemq2ajx85,False,,,,90.0,central,approved,,661d5b49b015b200155a20d2
+2024-04-15 16:53:43.551,2i8nfqq302,d2v8hsi5u1,False,,,,90.0,central,approved,,661d5b97b015b200155a20d5
+2024-04-24 14:50:05.348,4p7gd4kcbeo,ntejigi3xq,False,,,,110.0,central,approved,,66291c1d9b2de60015b8c916
+2024-04-24 16:27:12.819,u94p3rz9afd,m3sin70jd6,False,,,,90.0,central,approved,,662932e0440a12001537af6d
+2024-04-29 17:24:05.468,xmxues5xjsa,5f0e0b67af92089b5866bcd0,False,,,,679.5,central,approved,,662fd7b538130600150044b7
+2024-04-29 17:27:23.122,d1w01h7qip,ymkone1kobr,False,,,,90.0,central,approved,,662fd87b38130600150044ba
+2024-04-29 17:35:12.384,46ntzc4woy3,hiq29snm5rc,False,,,,90.0,central,approved,,662fda5038130600150044be
+2024-04-29 22:33:54.873,fr53jsz2het,hg5eiygq22w,False,,,,240.0,central,approved,,66302052a89d580015367d93
+2024-04-29 22:36:38.854,lhsmc5787i,yb9nixkct1d,False,,,,105.0,central,approved,,663020f6a89d580015367d96
+2024-04-29 22:42:35.479,couerb6irxu,5f0e0b67af92089b5866bcd0,False,,,,360.0,central,approved,,6630225ba89d580015367da2
+2024-04-29 22:52:59.484,3010oiw7nzs,5f0e0b67af92089b5866bcd0,False,,,,390.0,central,approved,,663024cba89d580015367daa
+2024-04-29 23:03:31.051,12umphnpjd78,m3sin70jd6,False,,,,90.0,central,approved,,66302743a89d580015367dad
+2024-04-29 23:04:14.615,143ujbg2ceg,m3sin70jd6,False,,,,90.0,central,approved,,6630276ea89d580015367daf
+2024-04-29 23:04:30.147,rtqbfqidzem,m3sin70jd6,False,,,,90.0,central,approved,,6630277ea89d580015367db1
+2024-04-29 23:05:42.437,gdv18xa3jt,m3sin70jd6,False,,,,90.0,central,approved,,663027c6a89d580015367db3
+2024-04-29 23:05:52.569,hzo5axovssd,m3sin70jd6,False,,,,90.0,central,approved,,663027d0a89d580015367db5
+2024-04-30 00:43:53.458,kj8tn2hgyt,5f0e0b67af92089b5866bcd0,False,,,,333.0,central,approved,,66303ec99255050015f3c164
+2024-04-30 01:25:56.183,61dhfgfvvth,vvf25kc9qab,False,,,,90.0,central,approved,,663048a49255050015f3c16e
+2024-04-30 15:23:40.412,hagkujek4t4,ntejigi3xq,False,,,,90.0,central,approved,,66310cfce5842d0015e3b131
+2024-05-06 16:17:55.067,yfwzljac7op,1da1bls8n0q,False,,,,90.0,central,approved,,663902b347c17e00150a3a27
+2024-05-06 16:18:04.853,1izrtxnx0yg,1da1bls8n0q,False,,,,90.0,central,approved,,663902bc47c17e00150a3a29
+2024-05-09 04:00:52.684,kndzfkjrx5b,kemq2ajx85,False,,,,100.0,central,approved,,663c4a745a9e370015abd0aa
+2024-05-09 16:54:16.932,jikzy1ob2r9,je2u145dk6p,False,,,,210.0,central,approved,,663cffb8ac3ec80015992581
+2024-05-19 18:27:24.686,p7dp5jk9na,ntejigi3xq,False,,,,30.0,central,approved,,664a448c6246e1001512a63a
+2024-05-21 17:10:07.793,vzv8wjjb4a,r595gqze5va,False,,,,35.0,central,approved,,664cd56fc479670015f620b0
+2024-05-22 17:33:52.635,gp9xgl1mpu5,r595gqze5va,False,,,,90.0,central,approved,,664e2c80c671df00153b2e6e
+2024-05-30 15:06:17.386,27rfh4ulelp,je2u145dk6p,False,,,,90.0,central,approved,,665895e97a5d830015883799
+2024-05-30 15:06:54.221,t8ejr01xw6,1da1bls8n0q,False,,,,90.0,central,approved,,6658960e7a5d83001588379c
+2024-05-30 15:07:26.433,oahdjdq529,r595gqze5va,False,,,,90.0,central,approved,,6658962e7a5d83001588379f
+2024-05-31 17:17:47.517,vitwz5i41w,aaeih2k7qwe,False,,,,90.0,central,approved,,665a063bb550190015b88ecc
+2024-05-31 17:27:06.726,97nhu0ocu3u,aaeih2k7qwe,False,,,,90.0,central,approved,,665a086ab550190015b88ed6
+2024-05-31 17:33:27.332,u10fqfk7jh,ufqovbhg3b,False,,,,90.0,central,approved,,665a09e7b550190015b88ee0
+2024-06-01 15:13:26.243,c2i76eo826t,nvibjg1ev77,False,,,,90.0,central,approved,,665b3a960332c30015793468
+2024-06-04 19:30:31.862,mgeo2gyteat,ntejigi3xq,False,,,,85.0,central,approved,,665f6b5717f0990015b8fa2b
+2024-06-05 02:01:48.547,ypegv7r6lld,r595gqze5va,False,,,,207.0,central,approved,,665fc70c87c16c0015bd7bac
+2024-06-07 04:30:42.872,p0k3ajy5ips,sid0en7kw6b,False,BCP,21592253799050,Ahorros,300.0,central,approved,,66628cf2e5aeb8001545eda7
+2024-06-07 18:08:01.420,37tf3z81i2s,1da1bls8n0q,False,,,,160.0,central,approved,,66634c8105e1430015f41d79
+2024-06-07 21:05:40.721,5k5qvoh6md,d2v8hsi5u1,False,,,,650.0,central,approved,,66637624311e370015bcb07c
+2024-06-14 02:03:42.490,g7msthk45mm,m3sin70jd6,False,,,,240.0,central,approved,,666ba4feb5dcb20015cab94c
+2024-06-19 16:12:51.087,nf47j7pl4to,m3sin70jd6,False,,,,90.0,central,approved,,6673038385bd51001572ddca
+2024-06-19 16:15:53.441,vqcv2xz18uh,5jpmu8l3wx5,False,,,,90.0,central,approved,,6673043985bd51001572ddd3
+2024-06-25 18:06:20.960,vz678zazfp,5jpmu8l3wx5,False,,,,90.0,central,approved,,667b071d0282000015a7efd5
+2024-06-25 18:08:16.026,haxkab626t5,u0ew272oqs,False,,,,90.0,central,approved,,667b07900282000015a7efd8
+2024-06-26 15:07:29.953,ij3ilsq8usc,u0ew272oqs,False,,,,90.0,central,approved,,667c2eb137e9140015e545af
+2024-06-26 15:15:36.493,q143sr7wt6f,hiq29snm5rc,False,,,,90.0,central,approved,,667c309837e9140015e545b4
+2024-06-26 20:33:08.059,ox6h8slt7vf,1da1bls8n0q,False,,,,90.0,central,approved,,667c7b040765530015b4cf53
+2024-07-01 16:57:18.458,qe2rznj01pp,kemq2ajx85,False,,,,256.0,central,approved,,6682dfee494df70015e9eb0a
+2024-07-01 21:31:26.560,3czfobkzwlt,u0ew272oqs,False,,,,90.0,central,approved,,6683202e53c474001568af26
+2024-07-02 12:31:10.297,4one2sjv5o,kemq2ajx85,False,,,,150.0,central,approved,,6683f30ed6c9b7001530ea0c
+2024-07-02 12:31:20.201,inzyyhn2cy,kemq2ajx85,False,,,,20.0,central,approved,,6683f318d6c9b7001530ea0e
+2024-07-02 18:23:36.184,n6m9j3bnhf,ntejigi3xq,False,,,,172.0,central,approved,,668445a8455ef00015dc1b55
+2024-07-03 21:58:56.591,qgadtuo1tgm,5jpmu8l3wx5,False,,,,95.0,central,approved,,6685c9a04924420015aa014b
+2024-07-03 23:14:43.324,ejagzczobhg,d7v6papylv,False,,,,120.0,central,approved,,6685db6341a0d70015dea94e
+2024-07-03 23:15:54.234,h2eag2gdu2w,5jpmu8l3wx5,False,,,,300.0,central,approved,,6685dbaa41a0d70015dea951
+2024-07-03 23:18:38.604,jm7kfrhcts,hiq29snm5rc,False,,,,100.0,central,approved,,6685dc4e41a0d70015dea955
+2024-07-04 17:11:32.345,grdtve6e8rg,m3sin70jd6,True,INTERBANK,8983223853996,Ahorros,337.0,central,approved,,6686d7c4089af500152f147b
+2024-07-04 19:53:14.574,q5y8qbxr7q,r595gqze5va,False,,,,272.0,central,approved,,6686fdaa1178db0015ed6378
+2024-07-04 22:49:32.142,3bwdj1330uo,hg5eiygq22w,True,BCP,19477598057073,Ahorros,270.0,central,approved,,668726fc9efafe00157ced4b
+2024-07-06 22:17:34.967,uzawcuv23q,d2v8hsi5u1,False,,,,200.0,central,approved,,6689c27f9f03b30015f298bb
+2024-07-08 21:58:30.580,zhley3s3gue,s1vvgxvvit,False,,,,80.0,central,approved,,668c6106f076b20015b93b88
+2024-07-12 01:27:59.767,ylv2ord8l5,1ic2uomuyk9,False,,,,200.0,central,approved,,6690869f1d1b7a0015a8ea34
+2024-07-15 21:42:46.755,qyp6wlriel,m3sin70jd6,True,INTERBANK,8983223853996,Ahorros,90.0,central,approved,,669597d68baaeb001500bf13
+2024-07-20 21:47:30.886,2xt2jxj4rxz,83f7j6v63vs,False,,,,90.0,central,approved,,669c30721bacc70015573aaf
+2024-07-23 14:46:14.588,febnw8dhq6,kemq2ajx85,True,BCP,19490508171092,Ahorros,170.0,central,approved,,669fc236b7a3810015ea9c85
+2024-07-31 14:25:20.414,7dl3elrlopq,kemq2ajx85,True,BCP,19490508171092,Ahorros,50.0,central,approved,,66aa4950d14a420015f42f51
+2024-07-31 22:11:44.525,l4sivbktwqc,hg5eiygq22w,False,BCP,19477598057073,Ahorros,30.0,central,approved,,66aab6a03a32e10015e4ddb0
+2024-08-01 15:58:26.743,dm2zppki7r,0k0zwtqxan4f,False,,,,90.0,central,approved,,66abb0a21bcdc600151322bd
+2024-08-02 13:58:30.609,ye1cyohaop,ntejigi3xq,False,,,,184.0,central,approved,,66ace606bc6cfe00157a88ad
+2024-08-02 14:21:09.841,fyeg0vyfend,m3sin70jd6,True,INTERBANK,8983223853996,Ahorros,407.0,central,approved,,66aceb55bc6cfe00157a88b0
+2024-08-02 14:58:14.984,ygi31bkiem9,1da1bls8n0q,False,,,,282.0,central,approved,,66acf407bc6cfe00157a88b2
+2024-08-02 16:37:02.198,ay9dp0idy48,3atyvx5pzeo,False,,,,65.0,central,approved,,66ad0b2eea15dc0015e001b7
+2024-08-02 17:02:04.359,816f3q4c2ke,at9n9964zg,False,,,,90.0,central,approved,,66ad110cea15dc0015e001ba
+2024-08-03 15:52:16.535,kwkehqc1k1i,5jpmu8l3wx5,True,BCP,19237290335004,Ahorros,560.0,central,approved,,66ae5230681b8500159a5220
+2024-08-03 16:15:55.919,c18eqqt2far,u0ew272oqs,False,,,,255.0,central,approved,,66ae57bb681b8500159a5226
+2024-08-03 16:34:37.725,ru4j13dzq6d,d2v8hsi5u1,False,,,,448.0,central,approved,,66ae5c1d681b8500159a5228
+2024-08-05 16:09:59.965,r7f1ox8thmm,hg5eiygq22w,True,BCP,19477598057073,Ahorros,230.0,central,approved,,66b0f9586cf82200157c7d69
+2024-08-22 23:41:12.847,3sfh7c59tpd,r595gqze5va,True,BCP,111111111,Ahorros,161.0,central,approved,,66c7cc98fbc053001508b7df
+2024-08-31 17:39:29.837,hsnz55h3w15,5jpmu8l3wx5,False,BCP,19237290335004,Ahorros,100.0,central,approved,,66d355510139f10015a23a2a
+2024-09-03 13:16:17.701,pxmd8fm638,hg5eiygq22w,False,BCP,19477598057073,Ahorros,50.0,central,approved,,66d70c21ccb8d4001583094f
+2024-09-03 14:28:11.827,3xko1xfagx8,gix6q39466,False,,,,80.0,central,approved,,66d71cfb8f70a300159fecb3
+2024-09-03 15:07:32.247,zydy41ncae9,1da1bls8n0q,False,,,,213.0,central,approved,,66d726348f70a300159fecb9
+2024-09-03 17:43:57.628,fot3ior3iw5,ntejigi3xq,False,,,,534.0,central,approved,,66d74add719559001515b273
+2024-09-04 19:33:31.716,z3nhc55kj6e,m3sin70jd6,True,INTERBANK,8983223853996,Ahorros,251.0,central,approved,,66d8b60b39358d001542f1f8
+2024-09-10 15:51:30.200,lhxjt3uotor,d2v8hsi5u1,False,,,,230.0,central,approved,,66e06b02b56fe10015b54847
+2024-09-18 15:15:56.391,kawzoomeuhi,hiq29snm5rc,False,,,,475.0,central,approved,,66eaeeac60be680015c77ca3
+2024-09-18 23:39:29.597,07h73wd3etm3,vvf25kc9qab,False,,,,90.0,central,approved,,66eb64b1589d95001527bcf4
+2024-09-19 16:48:32.397,vballriq7ji,at9n9964zg,False,,,,300.0,central,approved,,66ec55e0809ed100157994b8
+2024-10-02 19:19:57.708,orbf59eqre,m3sin70jd6,True,INTERBANK,8983223853996,Ahorros,214.0,central,approved,,66fd9cdd3221c90015f6e9ad
+2024-10-03 00:34:40.504,wn2on5e9k1,hg5eiygq22w,False,BCP,19477598057073,Ahorros,50.0,central,approved,,66fde6a0941a1500156953e1
+2024-10-03 01:01:52.360,scybwttmhw8,05zbuc4yzgvw,False,,,,90.0,central,approved,,66fded00941a1500156953e3
+2024-10-03 01:11:51.019,lfb2fi47bf,d2v8hsi5u1,False,,,,795.5,central,approved,,66fdef57941a1500156953e8
+2024-10-04 21:10:28.353,jkuc7bohl2a,ntejigi3xq,False,,,,179.0,central,approved,,670059c4fd32b40015314f23
+2024-10-04 21:13:27.006,90ki0u3rvu,hiq29snm5rc,False,,,,113.0,central,approved,,67005a77fd32b40015314f26
+2024-10-05 20:58:41.597,yn9c5b0t8u9,s1vvgxvvit,False,,,,108.0,central,approved,,6701a881a5e38c00153eae50
+2024-10-06 00:41:44.789,jcfblsa7unb,u0ew272oqs,False,,,,85.0,central,approved,,6701dcc83a790a0015f16d14
+2024-10-08 16:29:01.650,5evgb1aacyb,x8n926oxf1a,False,,,,363.25,central,approved,Pago de lote Sep. oct. nov,67055dcd541ed400151feb05
+2024-10-08 16:29:45.439,4iooihuk9ay,x8n926oxf1a,False,,,,62.25,central,approved,Pago de lote Sep. oct. nov,67055df9541ed400151feb07
+2024-10-08 16:29:55.030,z7juzsruikl,x8n926oxf1a,False,,,,62.25,central,approved,Pago de lote Sep. oct. nov,67055e03541ed400151feb09
+2024-10-08 16:33:38.989,2i0rnxqw4x7,uah4l0uz8n,False,,,,362.25,central,approved,pago de lote sep. oct. nov,67055ee3541ed400151feb0c
+2024-10-08 16:34:47.994,5wh9clkrl7y,q3hxby8hne,False,,,,900.0,central,approved,pago de lote sep. oct. nov,67055f28541ed400151feb0f
+2024-10-08 16:35:59.187,szvy3gmrx2i,th8r5at428,False,,,,3000.0,central,approved,pago de lote sep. oct. nov,67055f6f541ed400151feb12
+2024-10-15 17:25:18.159,wahkuo2yj4,x8n926oxf1a,False,,,,4900.0,central,approved,Pago de lote 211,670ea57e59048c0015151619
+2024-10-19 16:23:28.537,ozeavitcct,vvf25kc9qab,True,BCP,19103120066081,Ahorros,100.0,central,approved,,6713dd00dc98210015c45fbc
+2024-10-25 17:10:56.979,haa3zfmw31e,m3sin70jd6,False,INTERBANK,8983223853996,Ahorros,500.0,central,approved,,671bd121364f2d0015dba411
+2024-11-02 14:47:05.999,8q4pr7wk6g9,1da1bls8n0q,False,,,,924.0,central,approved,,67263b6ab880200015d9d5a9
+2024-11-02 23:44:59.213,reahxy5g8c,d2v8hsi5u1,False,,,,436.5,central,approved,,6726b97b3373a000158d74fa
+2024-11-03 15:15:04.340,glrftn8r56a,vvf25kc9qab,True,BCP,19103120066081,Ahorros,68.0,central,approved,,67279378d751b80015be1cea
+2024-11-03 15:37:22.906,9e724821w8b,m3sin70jd6,True,BCP,19194034365005,Ahorros,1260.0,central,approved,,672798b2d751b80015be1ced
+2024-11-04 12:58:01.118,agmy63kdclr,gix6q39466,False,,,,95.0,central,approved,,6728c4d95fa0a00015e305d3
+2024-11-04 16:27:40.617,hlsrc4jyehl,hiq29snm5rc,False,,,,98.0,central,approved,,6728f5fc2e55e70015a4530e
+2024-11-04 16:28:50.839,mxi9rd4c6n,ntejigi3xq,False,,,,290.0,central,approved,,6728f6422e55e70015a45311
+2024-11-04 22:13:01.477,fsxvjljz0rk,gvuwko7j36j,False,,,,335.0,central,approved,,672946ede333c400154c2d18
+2024-11-04 22:55:41.435,o27m2mp4ifh,x501b66tclb,False,,,,80.0,central,approved,,672950ed0898b500157241a9
+2024-11-05 12:34:35.048,6wrc7pkwril,hg5eiygq22w,False,BCP,19477598057073,Ahorros,40.0,central,approved,,672a10dbe2173f00154dc1e1
+2024-11-05 17:09:24.063,tfwjzczey6o,d2v8hsi5u1,False,,,,300.0,central,approved,,672a51446b22790015e317b3
+2024-11-05 23:06:18.390,wpq5vv1gx1g,icms5qdcyu,False,,,,320.0,central,approved,,672aa4eaceb262001507680f
+2024-11-06 18:23:02.682,7zt01dsshj6,s1vvgxvvit,False,,,,146.0,central,approved,,672bb4062608bf0015bf2a59
+2024-11-13 19:25:48.625,vggs9p1eru,ny84qr53umm,False,BBVA,0011-0827-0200402754,Ahorros,575.0,central,approved,CONFIRMAR EN YAPE,6734fd3cf9e962001564eec5
+2024-11-25 17:14:19.655,7tvpajxl704,q3hxby8hne,False,,1,Ahorros,126.0,central,approved,para completar 600 de lote Eli,6744b06b97be6f0015f0cfc8
+2024-11-25 17:20:42.474,1hr2c2rcnay,th8r5at428,False,,,,474.0,central,approved,Para los 600 del lote de Eli,6744b1ea97be6f0015f0cfcb
+2024-12-02 03:07:54.324,qxp3vzbl62h,iu3wn3jboop,True,BCP,19279122453068,Ahorros,55.0,central,approved,,674d248a1f9855001568e965
+2024-12-02 20:02:20.583,qzmita9rmlq,iu3wn3jboop,True,BCP,19279122453068,Ahorros,2.0,central,approved,,674e124cb4667b00154fcbb2
+2024-12-02 20:28:19.526,1mw54u4shl6,hiq29snm5rc,False,,,,89.0,central,approved,,674e1863b4667b00154fcbb4
+2024-12-02 20:29:42.017,4jja2ohblxo,ntejigi3xq,False,,,,560.0,central,approved,,674e18b6b4667b00154fcbb7
+2024-12-02 21:26:53.078,clmf351yny,d2v8hsi5u1,False,,,,346.0,central,approved,,674e261d03fcdd00150a2ec2
+2024-12-03 03:05:48.793,m4wy2t01cnq,m3sin70jd6,True,BCP,19194034365005,Ahorros,400.0,central,approved,,674e758c1fff7800159feba4
+2024-12-03 12:51:00.000,ef7l2xnr2f6,iu3wn3jboop,False,BCP,19279122453068,Ahorros,2961.0,central,approved,,674efeb4250d840015452782
+2024-12-03 13:21:42.743,wusdevrd3u9,1da1bls8n0q,False,,,,178.0,central,approved,,674f05e6250d840015452784
+2024-12-03 14:05:39.660,8pyxmk3di72,ndffc7pdfls,False,,,,80.0,central,approved,,674f1033bc7397001515a5b7
+2024-12-03 14:44:18.421,sldr0443m4,v7gg8i2up4k,False,,,,75.0,central,approved,,674f1942bc7397001515a5b9
+2024-12-03 23:57:41.300,wtdyu9gvsw,s1vvgxvvit,False,,,,89.0,central,approved,,674f9af519301e0015838721
+2024-12-04 23:33:55.830,78c2h8qiab7,icms5qdcyu,False,,,,43.0,central,approved,,6750e6e355b4b80015eed4a9
+2024-12-04 23:50:10.470,rzwq4smm0k8,nojfq5w40d,False,,,,20.0,central,approved,,6750eab255b4b80015eed4ab
+2024-12-09 20:43:32.768,3308flcflyx,hg5eiygq22w,False,BCP,19477598057073,Ahorros,310.0,central,approved,,67575674b0c1830015d18ce1
+2025-01-03 12:21:39.467,gcj888q03t,vvf25kc9qab,True,BCP,19103120066081,Ahorros,91.6,central,approved,,6777d6530a8c160015013005
+2025-01-03 19:46:17.599,80v6pl9lqhl,hiq29snm5rc,False,,,,191.0,central,approved,,67783e893952b900155af3b9
+2025-01-03 22:38:24.257,8s3r0s2jbcv,ntejigi3xq,False,,,,388.0,central,approved,,677866e03952b900155af3ce
+2025-01-04 11:21:15.548,0tzcih6bukuk,1da1bls8n0q,False,,,,247.0,central,approved,,677919ab1decb3001585d40b
+2025-01-04 11:24:25.753,6yhci7vdpek,gvuwko7j36j,False,,,,352.0,central,approved,,67791a691decb3001585d40d
+2025-01-04 11:27:23.890,l3zvtc5gkaq,x501b66tclb,False,,,,172.0,central,approved,,67791b1b1decb3001585d410
+2025-01-04 13:00:39.488,333awxvtqjg,m3sin70jd6,True,BCP,19194034365005,Ahorros,520.0,central,approved,,677930f72c2b0000152d1ea3
+2025-01-04 15:40:48.317,cuuvkwa06hn,ndffc7pdfls,False,,,,167.0,central,approved,,6779568083ddbf001573b269
+2025-01-04 21:12:00.256,tb9cjoqnql,izsy0gcpf1,False,,,,550.0,central,approved,pago de cuota lote ,6779a420bd11860015f03b2e
+2025-01-04 22:16:49.218,l2bzo0r40t,d2v8hsi5u1,False,,,,563.05,central,approved,,6779b351b3f0e20015a653af
+2025-01-05 03:39:21.993,njaxxwiie9o,yizro4hcoi,False,,,,90.0,central,approved,,6779feea0cc39100157e98c7
+2025-01-05 15:20:49.293,4wu0ihkdq4m,hg5eiygq22w,False,BCP,19477598057073,Ahorros,40.0,central,approved,,677aa351d0a96b001520fbbf
+2025-01-06 14:29:16.720,llz50e5s4ur,q3hxby8hne,False,,1,Ahorros,1460.0,central,approved,,677be8bc411afd0015e328d5
+2025-01-06 14:30:59.627,2o5rlb1gjod,iu3wn3jboop,False,BCP,19279122453068,Ahorros,1.0,central,approved,,677be923411afd0015e328d8
+2025-01-06 14:32:30.784,8zxyxbhd64e,iu3wn3jboop,False,BCP,19279122453068,Ahorros,1470.0,central,approved,,677be97e411afd0015e328da
+2025-02-05 11:18:25.486,xobdosz60xo,cis0qg8zicq,False,,,,110.0,central,approved,X yape,67a3490159e0a10015d2f97f
+2025-02-05 11:29:40.552,k3ius61wy1b,gvuwko7j36j,False,,,,275.0,central,approved,,67a34ba459e0a10015d2f981
+2025-02-05 11:34:46.213,nxny485v9a,x501b66tclb,False,,,,96.0,central,approved,,67a34cd659e0a10015d2f984
+2025-02-05 18:02:26.267,1q3miljt453,hg5eiygq22w,False,BCP,19477598057073,Ahorros,80.0,central,approved,,67a3a7b2216be700158fc04f
+2025-02-05 18:46:11.660,6hnw333b96s,yizro4hcoi,False,,,,150.0,central,approved,A número de yape ,67a3b1f3216be700158fc051
+2025-02-05 22:52:12.790,y3u70r59ggg,kpcbi3t45z,False,,,,187.0,central,approved,,67a3eb9c173ff000159929cd
+2025-02-06 00:57:40.248,n4kbw1e8xs,u0ew272oqs,False,,,,150.0,central,approved,,67a40904b0a3f10015418617
+2025-02-06 07:24:52.770,vn9n8l3zupk,m3sin70jd6,True,BCP,19194034365005,Ahorros,560.0,central,approved,,67a463c438fcaf00151f99b4
+2025-02-06 12:03:04.357,fr9490ced5m,ntejigi3xq,False,,,,425.0,central,approved,,67a4a4f8ca663200151cfcf9
+2025-02-06 12:39:24.384,23w5tvwrwy2,hiq29snm5rc,False,,,,305.0,central,approved,,67a4ad7cca663200151cfcfc
+2025-02-07 02:16:30.865,6k90nlt32go,d2v8hsi5u1,False,,,,448.68,central,approved,,67a56cfe9b0906001564709d
+2025-02-10 23:36:56.048,q1wr6ojbv7,q3hxby8hne,False,,1,Ahorros,694.0,central,approved,,67aa8d98624e8a0015976ae9
+2025-03-03 22:53:22.357,q2ertg9ukp9,m3sin70jd6,True,BCP,19194034365005,Ahorros,395.0,central,approved,,67c632e2c679520015dd9d3d
+2025-03-04 00:18:01.811,ywr2unl138,hg5eiygq22w,False,BCP,19477598057073,Ahorros,20.0,central,approved,,67c646b9e7593d00151fb85f
+2025-03-04 01:01:22.403,wyrnwuaeb8i,0rmtfg0016xf,True,BCP,34595351390061,Ahorros,90.0,central,approved,,67c650e2e7593d00151fb861
+2025-03-04 13:49:58.383,gsr2luamptc,cis0qg8zicq,False,,,,270.0,central,approved,X yape,67c70506cd687b0015f1cf98
+2025-03-04 18:45:42.398,8f2je6yw4pe,x501b66tclb,False,,,,49.0,central,approved,Yape,67c74a56c660dc001561984a
+2025-03-04 18:49:35.325,mt48mjskko,1da1bls8n0q,False,,,,367.0,central,approved,Yape,67c74b3fc660dc001561984d
+2025-03-04 18:50:35.824,0uaclpzrqfbk,gvuwko7j36j,False,,,,248.0,central,approved,Yape,67c74b7bc660dc001561984f
+2025-03-05 01:25:32.345,xonrfybe3h,d2v8hsi5u1,False,,,,448.0,central,approved,,67c7a80c3192f00015723225
+2025-03-05 12:11:20.556,ezpino1leh,ntejigi3xq,False,,,,339.0,central,approved,,67c83f685f323100157d8230
+2025-03-07 21:14:58.941,5f2oet2ulsu,kpcbi3t45z,False,,,,167.0,central,approved,Retira en efectivo,67cb61d208478900158d35dd
+2025-03-13 23:58:26.999,ncuepm0dtuf,q3hxby8hne,False,,1,Ahorros,715.0,central,approved,,67d37123e5998b00157c52fa
+2025-03-13 23:59:41.320,myls8veddh,iu3wn3jboop,False,BCP,19279122453068,Ahorros,715.0,central,approved,,67d3716de5998b00157c52fe
+2025-04-03 14:42:41.695,gpcgjonjt5t,1da1bls8n0q,False,,,,116.0,central,approved,Yape,67ee9e618c9c9300155cf6a3
+2025-04-03 14:45:42.343,loo361rtugo,x501b66tclb,False,,,,45.0,central,approved,Yape,67ee9f168c9c9300155cf6a6
+2025-04-03 14:51:14.588,6fbytpaz2ck,gvuwko7j36j,False,,,,62.0,central,approved,Yape,67eea0628c9c9300155cf6aa
+2025-04-03 21:10:43.530,0zelsdy0spb,m3sin70jd6,True,BCP,19194034365005,Ahorros,127.0,central,approved,,67eef953ebdcf50015af83d9
+2025-04-04 00:39:02.832,jliamd9l2v,s1vvgxvvit,False,,,,45.0,central,approved,,67ef2a26aca76b0015f2800a
+2025-04-04 19:09:42.184,96b93wzn85d,uf8std4hs9,False,,,,250.0,central,approved,,67f02e7646f3e80015ef4e70
+2025-04-04 20:19:03.391,uiz89lko3gd,m58hespt17s,False,,,,791.5,central,approved,pago de lote cierre de marzo,67f03eb7d3d75a0015e880b0
+2025-04-05 14:45:11.781,wqbj2nl9q9d,hiq29snm5rc,False,,,,207.0,central,approved,,67f141f71a115f0015b543a3
+2025-04-05 15:02:03.128,19js9u36jmh,x8n926oxf1a,False,,,,230.0,central,approved,"energizante, tradición, vigor",67f145eb1a115f0015b543a6
+2025-04-05 15:54:42.987,tsafuq9qw4,iu3wn3jboop,True,BCP,19401184285046,Ahorros,996.0,central,approved,,67f152431a115f0015b543b2
+2025-04-05 15:59:56.779,317ysscys0r,q3hxby8hne,True,BCP,19192008495071,Ahorros,998.0,central,approved,,67f1537c1a115f0015b543b7
+2025-04-05 16:01:56.327,iqzg78gdud,x8n926oxf1a,False,,,,270.0,central,approved,,67f153f41a115f0015b543bb
+2025-04-13 01:48:38.398,99bq6i43a26,cis0qg8zicq,False,,,,300.0,central,approved,X yape,67fb17f606ab4400158d88d5
+2025-04-18 15:01:09.499,ysvjacksp6,ugy3jhnw5jq,True,BCP,19196456626033,Ahorros,90.0,central,approved,,680269359f1b600015673092
+2025-04-23 00:41:04.273,w6d236nwmab,ugy3jhnw5jq,True,BCP,19196456626033,Ahorros,199.0,central,approved,,6808372006c8db001561bf17
+2025-04-28 00:48:43.295,veuje1f5b2b,ps6yld4jxmi,True,BCP,19199996461023,Ahorros,90.0,central,approved,,680ed06b584a8200151aadbc
+2025-04-29 13:41:11.349,9bwb6ji0664,74uid0fh13e,True,INTERBANK,8983374365314,Ahorros,140.0,central,approved,,6810d6f74917030015308458
+2025-04-30 18:46:56.327,xo3oqy8orm9,izsy0gcpf1,False,,,,319.0,central,approved,Retiro de comisión ,681270201b0d5e0015c1693b
+2025-05-04 00:21:22.145,bw7ik8tz7pn,0rmtfg0016xf,True,BCP,34595351390061,Ahorros,20.0,central,approved,,6816b302fab44500152b4087
+2025-05-04 16:19:06.395,gdk5fodtcqt,m58hespt17s,False,,,,791.5,central,approved,pago de lote ,6817937a4dfb0000157e4bcc
+2025-05-04 19:50:39.133,j5of9s0ud3,1da1bls8n0q,False,,,,151.0,central,approved,Yape ,6817c50f6d191600157f175d
+2025-05-04 19:53:42.557,8w2c22jqkic,gvuwko7j36j,False,,,,207.0,central,approved,Yape,6817c5c66d191600157f175f
+2025-05-04 21:11:30.270,6to0stnkx54,m3sin70jd6,True,BCP,19194034365005,Ahorros,137.0,central,approved,,6817d8026d191600157f1766
+2025-05-05 01:41:45.997,nar1v4j66af,cis0qg8zicq,False,,,,40.0,central,approved,Yape,6818175a50c4ff0015753b1b
+2025-05-05 03:20:25.418,ntwl8kvrigk,ntejigi3xq,False,,,,254.0,central,approved,,68182e7950c4ff0015753b26
+2025-05-05 16:21:48.368,aauirrjtcou,hg5eiygq22w,False,BCP,19477598057073,Ahorros,72.0,central,approved,,6818e59c5cffae0015427809
+2025-05-05 18:44:01.308,nc6wocieqlh,y70m5lperh,False,,,,100.0,central,approved,,681906f11628f8001500d08e
+2025-05-05 19:17:31.695,tgvpl17cxca,hiq29snm5rc,False,,,,397.0,central,approved,,68190ecb1628f8001500d091
+2025-05-05 19:36:00.750,op384wv02i,d2v8hsi5u1,False,,,,516.0,central,approved,,681913201628f8001500d093
+2025-05-06 22:32:32.733,jbulf2d8ile,iu3wn3jboop,False,BCP,19401184285046,Ahorros,769.0,central,approved,,681a8e000932590015a73889
+2025-05-06 22:33:50.545,pk8nu8876dp,s6txclcrqom,False,,,,760.0,central,approved,,681a8e4e0932590015a7388c
+2025-05-10 23:56:33.819,34rj6y1dzra,558t77brckx,False,,,,35.0,central,approved,Compra con saldo,681fe7b1e5ff83001557d775
+2025-05-18 19:13:54.097,z7ca41fc5le,y70m5lperh,False,,,,90.0,central,approved,,682a317251371200157ba445
+2025-05-23 18:49:12.607,f24gazl3hpd,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,93.0,central,approved,Enviar a PLIN ,6830c3282d2e6d00153397d9
+2025-05-25 11:56:28.550,201ozy2xc9o,mm9kzko9i4,False,,,,100.0,central,approved,Por emergencia ,6833056ccc2e090015b58ade
+2025-05-26 14:11:21.675,sjfq1si8e69,osqr1smcgqb,True,BBVA,001109390200129844,Ahorros,130.0,central,approved,,683476890492700015e576b3
+2025-05-27 22:08:00.627,qtxocfzoel,k4960fsrog,False,,,,105.0,central,approved,,683637c018a67b0015132466
+2025-05-30 22:41:45.956,zufe8ydwlh,y70m5lperh,False,,,,15.0,central,approved,,683a342aee8ca0001513e56c
+2025-06-02 15:50:41.277,iqkje6xqht7,osqr1smcgqb,True,BBVA,001109390200129844,Ahorros,300.0,central,approved,,683dc851b95d810015f1e4aa
+2025-06-02 16:24:36.719,mkw6ebl5ahs,y70m5lperh,False,,,,100.0,central,approved,,683dd044b95d810015f1e4ac
+2025-06-04 00:03:47.845,393w2y8j64v,m3sin70jd6,True,BCP,19194034365005,Ahorros,435.0,central,approved,,683f8d63b470a60015ea25e4
+2025-06-04 01:06:25.879,5sqwmhq5sfg,d2v8hsi5u1,False,,,,463.0,central,approved,,683f9c11b470a60015ea25ea
+2025-06-04 13:52:26.959,kx0aaktvra9,1da1bls8n0q,False,,,,162.0,central,approved,Yape ,68404f9bb470a60015ea25f4
+2025-06-04 18:58:58.016,s7r3deioir,4wqlqylvkme,False,,,,300.0,central,approved,Retiro para su paquete ,68409772b470a60015ea260c
+2025-06-05 14:14:42.463,3dps1widoxt,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,100.0,central,approved,Enviar a PLIN ,6841a652e23a5f0015c2cc39
+2025-06-05 17:08:08.854,bmg836cnsdh,74uid0fh13e,True,INTERBANK,8983374365314,Ahorros,260.0,central,approved,,6841cef8e23a5f0015c2cc54
+2025-06-05 19:56:43.970,ecvun394iqm,x8n926oxf1a,False,,,,175.0,central,approved,colageno loción y champu,6841f67ce23a5f0015c2cc75
+2025-06-05 20:11:19.861,ymw0n5uiexo,q3hxby8hne,False,BCP,19192008495071,Ahorros,510.0,central,approved,,6841f9e7e23a5f0015c2cc82
+2025-06-05 20:12:57.070,b8dbsddq15,s6txclcrqom,False,,,,700.0,central,approved,,6841fa49e23a5f0015c2cc85
+2025-06-05 20:53:55.108,c1tradoygzm,cis0qg8zicq,False,,,,72.0,central,approved,Yape,684203e3e23a5f0015c2cc88
+2025-06-09 07:41:57.376,c28wiblqib,u6i5ey8fv2i,False,,,,90.0,central,approved,compra con saldo,68469045cade1500152e0e9e
+2025-06-10 21:24:15.427,etv883ifrbe,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,200.0,central,approved,retiro 09 de junio,6848a27f7577d40015a058f1
+2025-06-12 03:10:18.875,lvsw2u139f8,ps6yld4jxmi,True,BCP,19199996461023,Ahorros,121.87,central,approved,,684a451a4a2b920015fd90ee
+2025-06-12 16:11:14.828,5d88bmap7,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,100.0,central,approved,Enviar a PLIN,684afc224a2b920015fd90f4
+2025-06-14 23:21:34.082,6ny3q9j7lsh,osqr1smcgqb,True,BBVA,001109390200129844,Ahorros,50.0,central,approved,,684e03feff0b0b001510494d
+2025-06-16 23:12:20.218,1eqdjqonzbv,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,99.0,central,approved,Enviar a PLIN,6850a4d4c6970d0015e7634d
+2025-06-23 23:49:10.624,oi5g5tsj24c,d2v8hsi5u1,False,,,,300.0,central,approved,Retiro,6859e7f6f2b141001568256f
+2025-06-23 23:57:14.453,z2unlv5p6mq,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,25.0,central,approved,retiro,6859e9daf2b1410015682573
+2025-06-27 22:00:18.341,vzcu38voq5,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,75.0,central,approved,Enviar a PLIN,685f14724a949a001571c3da
+2025-06-27 23:26:02.460,o645v974bsc,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,60.0,central,approved,Enviar a mi plin ,685f288a4a949a001571c3e7
+2025-06-29 22:50:41.075,r4weght5ofp,awb70ynf66,False,,,,300.0,central,approved,Para compras de paquete ,6861c341dc40a80015727cc9
+2025-06-30 20:27:50.812,jv25onkfydh,mm9kzko9i4,False,,,,1000.0,central,approved,UP GRADE EMPRESARIO,6862f3460b65840015373a83
+2025-07-01 02:25:21.134,w2wiyzfnjoj,4wqlqylvkme,False,BCP,19171221749059,Ahorros,240.0,central,approved,Pago de paquete Veronica,686347110b65840015373b12
+2025-07-01 02:30:34.403,mpo9bdneuc,4wqlqylvkme,False,BCP,19171221749059,Ahorros,90.0,central,approved,Pago paquete Verónica Paucar,6863484a0b65840015373b1b
+2025-07-01 16:28:04.998,0fywwmleo7q,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,50.0,central,approved,regularizó 50 dom 29/06,68640c95df30930015477c04
+2025-07-01 16:31:11.793,yp3yuuysd2,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,50.0,central,approved,Enviar a mi PLIN,68640d4fdf30930015477c06
+2025-07-01 21:38:44.221,47jd099q2wv,m58hespt17s,True,BCP,19375562493048,Corriente,791.5,central,approved,,68645564df30930015477c2b
+2025-07-02 18:47:44.625,3q2ebcb8x4q,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,300.0,central,approved,Enviar a PLIN ,68657ed0d63b220015c259c7
+2025-07-02 20:53:16.225,wap4i3ib629,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,210.0,central,approved,,68659c3cd63b220015c259e8
+2025-07-03 12:35:51.379,pw5cle4b8o,mm9kzko9i4,False,,,,600.0,central,approved,Por urgencia ,686679270ab6a7001573936e
+2025-07-03 12:39:55.481,upq7qpgnmt,4l7kowrlizu,False,,,,820.0,central,approved,Motivo de viaje ,68667a1b0ab6a70015739371
+2025-07-03 12:44:33.867,y3i1o0eikzq,q5b8soit6v,False,,,,180.0,central,approved,Por motivo de Viaje ,68667b310ab6a70015739374
+2025-07-03 12:49:27.594,p8tdww399q,tlsd01enpd8,False,,,,180.0,central,approved,Motivo de Viaje ,68667c570ab6a70015739377
+2025-07-03 13:02:29.473,q20nikbplap,awb70ynf66,False,,,,95.0,central,approved,Por motivo de viaje ,68667f650ab6a7001573937a
+2025-07-03 13:06:22.854,vcqxgc1vrke,l7bvex4o43c,False,,,,1930.0,central,approved,Por motivo de viaje ,6866804e0ab6a7001573937d
+2025-07-03 14:03:15.116,pbdom52kf28,74uid0fh13e,True,INTERBANK,8983374365314,Ahorros,175.29,central,approved,,68668da30367cd0015f1ab88
+2025-07-03 14:19:33.617,sqfvw6c4c7,1da1bls8n0q,False,,,,224.0,central,approved,Yape,686691750367cd0015f1ab8d
+2025-07-03 14:21:13.211,1ybl7mkm7ui,gvuwko7j36j,False,,,,229.0,central,approved,Yape,686691d90367cd0015f1ab8f
+2025-07-03 14:22:50.313,wz057mlf967,hiq29snm5rc,False,,,,521.0,central,approved,,6866923a0367cd0015f1ab91
+2025-07-03 14:24:27.505,xskjo7rbfln,ntejigi3xq,False,,,,647.0,central,approved,,6866929b0367cd0015f1ab95
+2025-07-03 14:30:56.869,07odm6qmid93,stdvp9vbifp,True,INTERBANK,091 3302398397,Ahorros,30.0,central,approved,,686694200367cd0015f1ab98
+2025-07-03 19:33:27.809,8lfb3swm4bc,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,80.0,central,approved,ENVIAR A PLIN,6866db070367cd0015f1abfa
+2025-07-03 19:58:51.380,2n7gy7bqh4t,i0wnqk6bbro,False,,,,130.0,central,approved,Yape ,6866e0fb0367cd0015f1abff
+2025-07-03 22:07:13.516,m83ldk5wupt,hjqev544hf,False,,,,350.0,central,approved,Afiliación pack ejecutivo,6866ff110367cd0015f1ac07
+2025-07-03 23:14:40.185,cv0zzsvtlz,d2v8hsi5u1,False,,,,505.0,central,approved,Cobro regalías ,68670ee00367cd0015f1ac13
+2025-07-04 16:06:37.897,vfan84r65db,m3sin70jd6,True,BCP,19194034365005,Ahorros,525.0,central,approved,,6867fc0dd0c86e0015190478
+2025-07-04 16:08:15.440,q0kuwexh7u,osqr1smcgqb,True,BBVA,001109390200129844,Ahorros,500.0,central,approved,,6867fc6fd0c86e001519047a
+2025-07-04 18:17:04.015,82j7u5ytyjg,x501b66tclb,False,,,,29.0,central,approved,Yape ,68681aa0d0c86e001519047f
+2025-07-05 00:08:21.473,sphqgky1hrb,y70m5lperh,False,,,,25.0,central,approved,,68686cf5c424ed0015cc0c9c
+2025-07-05 00:14:43.349,h9d8qd82w4b,kffesyap2v9,False,,,,2087.0,central,approved,,68686e73c424ed0015cc0c9e
+2025-07-05 17:17:20.524,are7kg4qv7d,jf353j0klp8,False,,,,185.0,central,approved,"Enviar a YAPE 977830568
+Naysha",68695e20437a100015417fc3
+2025-07-07 17:43:28.444,to27vftzn7g,x8n926oxf1a,False,,,,165.0,central,approved,3champu act junio,686c07407b90d00015cc86d3
+2025-07-07 18:02:30.594,yxgdh68yf3,q3hxby8hne,False,BCP,19192008495071,Ahorros,520.0,central,approved,.,686c0bb67b90d00015cc86e4
+2025-07-07 18:03:25.409,yd535dozq3,s6txclcrqom,False,,,,700.0,central,approved,.,686c0bed7b90d00015cc86e7
+2025-07-11 15:22:51.237,1yo6p0icl04,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,100.0,central,approved,Enviar a mi PLIN ,68712c4b3bb2ba0015f6127a
+2025-07-12 01:27:21.161,iz32j51r,jf353j0klp8,False,,,,90.0,central,approved,Retiro del 23 junio,6871b9f9621a750015d8177f
+2025-07-22 02:19:36.549,jzwrq7z3as,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,100.0,central,approved,Pago ya realizado ,687ef5389747a400158f9e8a
+2025-07-22 02:20:08.728,7i11i79kn4,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,76.0,central,approved,Retiro a plin,687ef5589747a400158f9e8c
+2025-07-23 14:16:00.657,jfcug0ej7zp,nyafaejdejr,False,,,,90.0,central,approved,Enviar a YAPE,6880eea05af4d9001515a421
+2025-07-23 15:52:02.154,v3t84h9mz1,nyafaejdejr,False,,,,90.0,central,approved,Para afiliación ,68810522305c440015e3c968
+2025-07-24 23:51:52.505,v6nfesad09,4l7kowrlizu,False,,,,250.0,central,approved,Para recompras,6882c7185a4f06001547ce46
+2025-08-01 04:27:23.060,l6qndx8ettl,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,80.0,central,approved,Retiro del 30 Julio,688c422ba318e50015168839
+2025-08-01 04:29:30.046,8w009n0qzpj,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,50.0,central,approved,retiro 31 julio,688c42aaa318e5001516883b
+2025-08-01 13:16:28.485,kui8hsdgrsp,mm9kzko9i4,False,,,,680.0,central,approved,Para recompra ,688cbe2c580430001557e8ee
+2025-08-02 12:56:02.020,jtyzd3jmufj,4l7kowrlizu,False,,,,565.0,central,approved,Para recompras,688e0ae24fc2a70015f89256
+2025-08-02 16:51:59.401,lcpirfvk5bh,5f0e0b67af92089b5866bcd0,False,,,,1499.0,central,approved,,688e422f5b14a70015e373fe
+2025-08-02 22:07:48.791,0fybnyzdvhb5,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,70.0,central,approved,ENVIAR A PLIN,688e8c345b14a70015e37424
+2025-08-03 20:57:24.023,902428wbg1,osqr1smcgqb,False,BBVA,001109390200129844,Ahorros,388.0,central,approved,Enviar a mi PLIN,688fcd34508ae30015eb1ba3
+2025-08-04 12:46:29.686,xld9tvajwue,tlsxiy6o7on,False,,,,172.0,central,approved,,6890aba5e1e87a001520d243
+2025-08-04 16:46:46.718,ila6qcuhjq,1da1bls8n0q,False,,,,114.0,central,approved,Yape ,6890e3f68e31d300150bf0a9
+2025-08-04 16:48:16.497,r3eu839lg6,i0wnqk6bbro,False,,,,90.0,central,approved,Yape ,6890e4508e31d300150bf0ab
+2025-08-04 16:50:22.124,asvq2hgfcpk,gvuwko7j36j,False,,,,123.0,central,approved,Yape ,6890e4ce8e31d300150bf0ae
+2025-08-04 17:05:16.488,etxwbnbskz,iu3wn3jboop,False,BCP,19401184285046,Ahorros,90.0,central,approved,Caja de tradición ,6890e84c8e31d300150bf0bd
+2025-08-04 17:06:53.249,t4sv8f06xs,q3hxby8hne,False,BCP,19192008495071,Ahorros,55.0,central,approved,Champu anticaida,6890e8ad8e31d300150bf0c0
+2025-08-04 17:07:34.761,i5boejlwqp,x8n926oxf1a,False,,,,55.0,central,approved,Champu anticaida,6890e8d68e31d300150bf0c3
+2025-08-04 17:35:38.525,vpsbfibygti,q3hxby8hne,False,BCP,19192008495071,Ahorros,790.0,central,approved,,6890ef6a8e31d300150bf0d3
+2025-08-04 17:36:26.677,aw0s3ni3q9e,s6txclcrqom,False,,,,790.0,central,approved,,6890ef9a8e31d300150bf0d6
+2025-08-04 19:03:42.197,scq0b2dtoqp,8mx4f7vaqox,False,,,,620.0,central,approved,,6891040e8e31d300150bf0e1
+2025-08-04 19:05:56.989,3ed4o3q98ow,hiq29snm5rc,False,,,,436.0,central,approved,,689104958e31d300150bf0e5
+2025-08-04 22:32:04.544,v7ogoy4dtrd,ntejigi3xq,False,,,,1154.0,central,approved,,689134e48347da0015292748
+2025-08-05 00:11:56.281,b3fn4lz6yj,mm9kzko9i4,False,,,,200.0,central,approved,,68914c4c8347da001529274b
+2025-08-05 00:42:46.042,ibirwa1r648,3yfk7gwx048,False,,,,505.0,central,approved,Yape,689153868347da001529274e
+2025-08-05 14:32:46.475,uaptv8ydnu,74uid0fh13e,True,INTERBANK,8983374365314,Ahorros,130.0,central,approved,,6892160e1fa9240015901c7f
+2025-08-05 19:26:54.564,hnvypy7myc6,m3sin70jd6,True,BCP,19194034365005,Ahorros,658.0,central,approved,,68925afec0feae0015117389
+2025-08-05 22:42:45.199,hmtzc03l3ff,7tfrkhuzmy,False,,,,536.78,central,approved,,689288e556a70d00156bd62b
+2025-08-06 00:29:05.475,fglnifd6bda,kffesyap2v9,True,BCP,35507578433019,Ahorros,1277.0,central,approved,,6892a1d16ade5b0015d06374
+2025-08-06 00:45:56.619,23kvblke2iw,hg5eiygq22w,False,BCP,19477598057073,Ahorros,40.0,central,approved,,6892a5c46ade5b0015d06376
+2025-08-06 13:44:00.122,isaxb1s0cw,d2v8hsi5u1,True,BCP,19196246360043,Ahorros,684.0,central,approved,Comisiones ,68935c2009aa5f0015f982fd
+2025-08-06 13:54:54.048,iqo9qs0j77,lt03gej18il,False,,,,115.0,central,approved,Yape,68935eae09aa5f0015f982ff
+2025-08-06 17:15:11.465,7amw7x2ps9t,gj8q3ermgug,False,,,,90.0,central,approved,Yape,68938d9fe6acaa001564b1ff
+2025-08-11 21:16:41.502,n4u34o8y6e,y70m5lperh,False,,,,183.0,central,approved,,689a5db9b9bf3300158fa202
+2025-08-11 21:17:35.773,jemb7xt0ya,k4960fsrog,False,,,,117.0,central,approved,,689a5defb9bf3300158fa205
+2025-08-13 18:23:36.072,4z1z9jm1k63,9be6j158r1g,False,,,,80.0,central,approved,Compra con saldo,689cd8285da059001565c171

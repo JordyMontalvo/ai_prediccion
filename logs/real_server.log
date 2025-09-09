@@ -1,0 +1,12 @@
+INFO:__main__:✅ Modelo cargado exitosamente desde /home/saywite/Documents/sifrah/ml-prediction/scripts/deployment/../../models/mlm_leadership_model_real_data.pkl
+INFO:__main__:📊 Features esperadas: 23 columnas
+INFO:__main__:🔧 Tipo de modelo: RandomForestClassifier
+INFO:__main__:🚀 Iniciando servidor MLM API en puerto 5000
+INFO:__main__:🔧 Modo debug: False
+ * Serving Flask app 'mlm_api_server'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.95:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
